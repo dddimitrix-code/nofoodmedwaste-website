@@ -166,6 +166,14 @@ html{scroll-behavior:smooth}section[id],h2[id]{scroll-margin-top:125px}@media(ma
 .soon-card .soon-feature-description{margin:5px 0 0;font-size:14px;line-height:1.55;color:var(--muted)}
 .soon-card .soon-feature-heading .coming-badge{margin-left:0;white-space:nowrap}
 @media(max-width:480px){.soon-card{padding:22px}.soon-card .soon-feature-description{font-size:13.5px}}
+
+/* Tree-Nation Climate Action Website — footer integration */
+.tree-nation-section{margin:0 auto 30px;padding:25px 18px;text-align:center;border:1px solid rgba(196,235,210,.25);border-radius:20px;background:rgba(255,255,255,.055)}
+.tree-nation-section h2{font-size:clamp(19px,2.4vw,27px);line-height:1.35;margin:0 auto 12px;max-width:780px;color:#fff}
+.tree-nation-section p{margin:0 auto 20px;max-width:680px;color:#d4e9dc;line-height:1.6}
+.tree-nation-widget{display:flex;justify-content:center;align-items:center;min-height:65px;max-width:100%;overflow-wrap:anywhere}
+.tree-nation-widget a:focus-visible{outline:3px solid #ffe08b;outline-offset:4px}
+@media(max-width:600px){.tree-nation-section{padding:22px 12px;margin-bottom:24px}}
 </style>
 
 
@@ -326,7 +334,14 @@ html{scroll-behavior:smooth}section[id],h2[id]{scroll-margin-top:125px}@media(ma
 </div>
 <div class="android-attribution shared-platform-legal">Android is a trademark of Google LLC. The Android robot is reproduced from work created and shared by Google and used according to the Creative Commons 3.0 Attribution License.<br/>Apple, the Apple logo, iPhone, iPad, and App Store are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</div></div></section>
 </main>
-<footer><div class="wrap"><div class="footgrid"><div><img alt="NoFoodMedWaste" class="footlogo" src="assets/brand-logo-new.png"/><p>Save Resources. Reduce Waste. Make an Impact.</p></div><div><div class="footerTitle">Quick Links</div><div class="footerlinks2"><a href="https://www.nofoodmedwaste.com/" rel="noopener" target="_blank">🌐 Website<br/>www.nofoodmedwaste.com</a><a href="https://app.nofoodmedwaste.com" rel="noopener" target="_blank">🚀 Open App<br/>app.nofoodmedwaste.com</a><a href="mailto:support@nofoodmedwaste.com">📱 Android Testing<br/>Contact Us</a><a href="mailto:support@nofoodmedwaste.com">📧 Contact<br/>support@nofoodmedwaste.com</a></div></div><div><div class="footerTitle">Legal</div><div class="footerlinks"><a href="https://app.nofoodmedwaste.com/privacy" rel="noopener" target="_blank">Privacy Policy</a><a href="https://app.nofoodmedwaste.com/terms" rel="noopener" target="_blank">Terms &amp; Conditions</a><a href="https://app.nofoodmedwaste.com/accessibility" rel="noopener" target="_blank">Accessibility</a></div></div></div><div class="copy">© 2026 NoFoodMedWaste 🌱</div></div></footer>
+<footer><div class="wrap"><section class="tree-nation-section" aria-labelledby="tree-nation-title">
+<h2 id="tree-nation-title">Together, we reduce food, medicine and cosmetic waste and help restore forests.</h2>
+<p>Supporting reforestation through Tree-Nation's Climate Action Website initiative.</p>
+<div class="tree-nation-widget" aria-label="Tree-Nation Climate Action Website label">
+<div data-widget-type="offset-website" data-tree-nation-code="87efd36b0a3ae62f" data-lang="en" data-theme="dark"></div>
+</div>
+</section><div class="footgrid"><div><img alt="NoFoodMedWaste" class="footlogo" src="assets/brand-logo-new.png"/><p>Save Resources. Reduce Waste. Make an Impact.</p></div><div><div class="footerTitle">Quick Links</div><div class="footerlinks2"><a href="https://www.nofoodmedwaste.com/" rel="noopener" target="_blank">🌐 Website<br/>www.nofoodmedwaste.com</a><a href="https://app.nofoodmedwaste.com" rel="noopener" target="_blank">🚀 Open App<br/>app.nofoodmedwaste.com</a><a href="mailto:support@nofoodmedwaste.com">📱 Android Testing<br/>Contact Us</a><a href="mailto:support@nofoodmedwaste.com">📧 Contact<br/>support@nofoodmedwaste.com</a></div></div><div><div class="footerTitle">Legal</div><div class="footerlinks"><a href="https://app.nofoodmedwaste.com/privacy" rel="noopener" target="_blank">Privacy Policy</a><a href="https://app.nofoodmedwaste.com/terms" rel="noopener" target="_blank">Terms &amp; Conditions</a><a href="https://app.nofoodmedwaste.com/accessibility" rel="noopener" target="_blank">Accessibility</a></div></div></div><div class="copy">© 2026 NoFoodMedWaste 🌱</div></div></footer>
+<script src="https://widgets.tree-nation.com/js/widgets/v3/widgets.min.js" defer></script>
 <script>
 // v32 accessibility: keep the navigation disclosure state synchronized.
 const h = document.getElementById('hamb');
