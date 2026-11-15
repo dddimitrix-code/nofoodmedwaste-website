@@ -183,6 +183,27 @@ html{scroll-behavior:smooth}section[id],h2[id]{scroll-margin-top:125px}@media(ma
   footer .footgrid>.tree-nation-section p{font-size:13px;line-height:1.5;margin-bottom:10px}
 }
 @media (max-width:900px){footer .footgrid>.tree-nation-section{margin:0;max-width:100%}}
+
+/* v33.7: platform QR codes; keep existing CTA destinations unchanged. */
+.platform-qr{margin:20px auto 0;max-width:192px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.platform-qr img{display:block;width:152px;height:152px;max-width:100%;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px}
+.platform-qr figcaption{font-size:13px;line-height:1.45;color:var(--muted);max-width:200px}
+.platform-qr a{color:var(--g);font-weight:700;text-underline-offset:3px}
+@media(max-width:800px){.platform-qr img{width:144px;height:144px}}
+.hero-more{margin-top:12px}.hero-more a{font-weight:750;color:var(--g);text-decoration:underline;text-underline-offset:3px}.hero-more a:hover{text-decoration-thickness:2px}
+
+/* v33.9: responsive paired CTAs for Smart Scan */
+.smartpromo-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:22px}
+.smartpromo-actions .btn{white-space:normal;text-align:center}
+@media(max-width:480px){.smartpromo-actions{flex-direction:column;align-items:stretch}.smartpromo-actions .btn{width:100%}}
+
+/* v34.0: Social profiles in the existing footer Quick Links column */
+.footer-social{margin-top:22px}
+.footer-social-links{display:flex;flex-wrap:wrap;gap:12px 18px}
+.footer-social-links a{display:inline-flex;align-items:center;gap:9px;color:#d9eee6;text-decoration:none;min-height:44px}
+.footer-social-links a:hover{text-decoration:underline;color:#fff}
+.footer-social-links a:focus-visible{outline:3px solid #ffe08b;outline-offset:4px;border-radius:5px}
+.footer-social-links svg{width:21px;height:21px;flex:none}
 </style>
 
 
@@ -206,7 +227,7 @@ html{scroll-behavior:smooth}section[id],h2[id]{scroll-margin-top:125px}@media(ma
 <a href="#download">Choose Platform</a>
 </div></div></nav>
 <main id="top">
-<section class="hero"><div class="wrap heroGrid"><div><span class="pill">🌱 Food + Medicine + Cosmetics Waste Prevention</span><div class="availability"><span>✅ Web App Available</span><a href="https://app.nofoodmedwaste.com" rel="noopener" target="_blank">🚀 Open now at app.nofoodmedwaste.com</a><span>🚀 Closed Testing Active</span></div><h1>Stop waste before it happens.</h1>
+<section class="hero"><div class="wrap heroGrid"><div><span class="pill">🌱 Food + Medicine + Cosmetics Waste Prevention</span><div class="availability"><span>✅ Android App Available on Google Play</span><span>✅ Web App Available</span><a href="https://app.nofoodmedwaste.com" rel="noopener" target="_blank">🌐 Access anywhere at app.nofoodmedwaste.com</a></div><h1>Stop waste before it happens.</h1>
 <div class="hero-benefits">
 <div>✓ Track expiry dates</div>
 <div>✓ Track cosmetic PAO after opening</div>
@@ -214,10 +235,10 @@ html{scroll-behavior:smooth}section[id],h2[id]{scroll-margin-top:125px}@media(ma
 <div>✓ Reduce food, medicine &amp; cosmetic waste</div>
 <div>✓ Promote responsible disposal</div>
 <div>✓ Measure your environmental impact</div>
-</div><div class="actions"><a class="btn primary" href="https://app.nofoodmedwaste.com" rel="noopener" target="_blank">🚀 Open App</a><a class="btn secondary" href="#features">See Features</a></div></div><div class="heroVisual"><img alt="NoFoodMedWaste Smart Scan" src="assets/promo-smart-scan.png"/></div></div></section>
+</div><div class="actions"><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.nofoodmedwaste.app" rel="noopener" target="_blank">▶ Get it on Google Play</a><a class="btn secondary" href="https://app.nofoodmedwaste.com/" rel="noopener" target="_blank">🌐 Open Web App</a></div><div class="hero-more"><a href="#features">See Features →</a></div></div><div class="heroVisual"><img alt="NoFoodMedWaste Smart Scan" src="assets/promo-smart-scan.png"/></div></div></section>
 <section class="section" id="how"><div class="wrap"><div class="head"><h2>How It Works</h2><p>From scanning to measurable impact in four simple steps.</p></div><div class="steps"><div class="card"><div class="num">1</div><h3>Scan Food &amp; Medicines</h3><p>Add food, medicines and cosmetics using Smart Scan, Barcode Scan, OCR or manual entry.</p></div><div class="card"><div class="num">2</div><h3>Track Expiry &amp; PAO</h3><p>Monitor expiry dates and cosmetic Period After Opening (PAO).</p></div><div class="card"><div class="num">3</div><h3>Get Smart Reminders</h3><p>Receive reminders before products expire or reach their PAO.</p></div><div class="card"><div class="num">4</div><h3>Reduce Waste</h3><p>Use products in time, dispose responsibly and reduce unnecessary waste.</p></div></div></div></section>
 <section class="section" id="features"><div class="wrap"><div class="head"><h2>Core Features</h2><p>Everything you need to track food, medicines and cosmetics, stay organized and reduce waste.</p></div><div class="features"><div class="card smart"><div style="display:flex;align-items:center;gap:10px;margin-bottom:4px"><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;font-size:28px;line-height:1">✨</span><h3 style="margin:0">Smart Scan</h3></div><div class="checks">✓ Product identification<br/>✓ Barcode detection<br/>✓ Best before &amp; expiry date detection</div></div><div class="card"><h3>💊 Medicine Tracking</h3><p>Organize medicines and monitor expiry dates.</p></div>
-<div class="card"><h3>🧴 Cosmetics Tracking</h3><p>Track cosmetics, PAO and minimum durability dates.</p></div><div class="card"><h3>👨‍🍳 AI Chef</h3><p>Get personalized meal ideas from ingredients already at home.</p></div><div class="card"><h3>🗓️ Weekly Meal Plan</h3><p>Plan meals around what you already have.</p></div><div class="card"><h3>🛒 Shopping List</h3><p>Create smarter lists and track shopping progress.</p></div><div class="card"><h3>🌍 Impact &amp; Footprint</h3><p>Understand the resources and money your actions can help save.</p></div><div class="card"><h3>♻️ Responsible Disposal</h3><p>Get guidance to help dispose of products more responsibly.</p></div></div></div></section><section class="section" id="smart-scan-promo"><div class="wrap"><div class="smartpromo"><span class="early">MAIN FEATURE</span><h2 style="font-size:42px;margin:10px 0 12px"><span aria-hidden="true">✨</span> Smart Scan</h2><div class="checks" style="font-size:18px">✓ Identify products automatically.<br/>✓ Detect barcodes.<br/>✓ Detect expiry dates.</div><div style="margin-top:22px"><a class="btn primary" href="https://app.nofoodmedwaste.com" rel="noopener" target="_blank">Try It Now →</a></div></div></div></section>
+<div class="card"><h3>🧴 Cosmetics Tracking</h3><p>Track cosmetics, PAO and minimum durability dates.</p></div><div class="card"><h3>👨‍🍳 AI Chef</h3><p>Get personalized meal ideas from ingredients already at home.</p></div><div class="card"><h3>🗓️ Weekly Meal Plan</h3><p>Plan meals around what you already have.</p></div><div class="card"><h3>🛒 Shopping List</h3><p>Create smarter lists and track shopping progress.</p></div><div class="card"><h3>🌍 Impact &amp; Footprint</h3><p>Understand the resources and money your actions can help save.</p></div><div class="card"><h3>♻️ Responsible Disposal</h3><p>Get guidance to help dispose of products more responsibly.</p></div></div></div></section><section class="section" id="smart-scan-promo"><div class="wrap"><div class="smartpromo"><span class="early">MAIN FEATURE</span><h2 style="font-size:42px;margin:10px 0 12px"><span aria-hidden="true">✨</span> Smart Scan</h2><div class="checks" style="font-size:18px">✓ Identify products automatically.<br/>✓ Detect barcodes.<br/>✓ Detect expiry dates.</div><div class="smartpromo-actions"><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.nofoodmedwaste.app" rel="noopener" target="_blank">▶ Get it on Google Play</a><a class="btn secondary" href="https://app.nofoodmedwaste.com/" rel="noopener" target="_blank">Try Web App →</a></div></div></div></section>
 <section class="section" id="screens">
 <div class="wrap">
 <div class="head">
@@ -256,7 +277,7 @@ html{scroll-behavior:smooth}section[id],h2[id]{scroll-margin-top:125px}@media(ma
 <li>Unlimited Cosmetics inventory</li>
 <li>Cosmetics PAO tracking and reminders</li>
 </ul>
-<a class="btn secondary" href="https://app.nofoodmedwaste.com" rel="noopener" target="_blank">Open App</a>
+<a class="btn secondary" href="https://app.nofoodmedwaste.com" rel="noopener" target="_blank">Open Web App</a>
 </article>
 <article aria-labelledby="premium-plan-title" class="plan-card premium">
 <h3 class="plan-name" id="premium-plan-title"><img class="premium-crown" src="assets/premium-crown.png" alt="" aria-hidden="true"> Premium</h3>
@@ -289,7 +310,7 @@ html{scroll-behavior:smooth}section[id],h2[id]{scroll-margin-top:125px}@media(ma
 <div class="faq-item"><h3>Does NoFoodMedWaste track cosmetics?</h3><p>Yes. You can organize cosmetics, track minimum durability dates and manage Period After Opening (PAO) information.</p></div>
 <div class="faq-item"><h3>What is PAO?</h3><p>PAO (Period After Opening) indicates the recommended period of use after a cosmetic product has been opened.</p></div>
 <div class="faq-item"><h3>What is Smart Scan?</h3><p>Smart Scan uses AI to identify products, barcodes and expiry dates.</p></div>
-<div class="faq-item"><h3>Is the Android app available?</h3><p>Currently available through Closed Testing.</p></div>
+<div class="faq-item"><h3>Is the Android app available?</h3><p>Yes. Download the Android app from Google Play.</p></div>
 <div class="faq-item"><h3>Will there be an iPhone version?</h3><p>iOS support is planned and coming soon.</p></div>
 </div><div style="text-align:center;margin-top:26px"><a class="btn secondary" href="https://app.nofoodmedwaste.com/faq" rel="noopener" target="_blank">❓ View Full FAQ</a></div>
 </div></section>
@@ -323,18 +344,20 @@ html{scroll-behavior:smooth}section[id],h2[id]{scroll-margin-top:125px}@media(ma
 <section class="section" id="download"><div class="wrap">
 <div class="head" style="text-align:center;margin-left:auto;margin-right:auto">
 <h2>Use NoFoodMedWaste Anywhere</h2>
-<p>Available on the Web, in Android Closed Testing, with iOS coming soon.</p>
+<p>Available now on Google Play and the Web, with iOS coming soon.</p>
 </div>
 <div class="platform-grid">
 <div class="platform-card">
 <div class="platform-icon">🌐</div><h3>Web App</h3><div class="platform-status">Available now</div>
 <a class="platform-action" href="https://app.nofoodmedwaste.com/" rel="noopener" target="_blank">Open Web App</a>
+<figure class="platform-qr"><a href="https://app.nofoodmedwaste.com/" target="_blank" rel="noopener" aria-label="Open NoFoodMedWaste Web App"><img src="assets/web-app-qr.png" width="152" height="152" loading="lazy" alt="QR code to open the NoFoodMedWaste Web App"/></a><figcaption>Scan to open the Web App</figcaption></figure>
 </div>
 <div class="platform-card">
 <svg aria-label="Android" class="platform-logo android-logo" role="img" viewbox="0 0 120 80">
 <g fill="#3DDC84"><path d="M29 29c2-10 9-18 18-22l-6-9 4-2 7 10c3-1 6-1 8-1s5 0 8 1l7-10 4 2-6 9c9 4 16 12 18 22H29z"></path><path d="M25 33h70v31c0 6-5 11-11 11H36c-6 0-11-5-11-11V33z"></path><rect height="31" rx="5" width="10" x="12" y="35"></rect><rect height="31" rx="5" width="10" x="98" y="35"></rect><rect height="18" rx="5" width="11" x="39" y="67"></rect><rect height="18" rx="5" width="11" x="70" y="67"></rect></g>
-<circle cx="46" cy="20" fill="#fff" r="2.5"></circle><circle cx="74" cy="20" fill="#fff" r="2.5"></circle></svg><h3>Android</h3><div class="platform-status">Closed Testing Active</div>
-<a class="platform-action" href="mailto:support@nofoodmedwaste.com">Join Android Testing</a>
+<circle cx="46" cy="20" fill="#fff" r="2.5"></circle><circle cx="74" cy="20" fill="#fff" r="2.5"></circle></svg><h3>Android</h3><div class="platform-status">Available Now</div>
+<a class="platform-action" href="https://play.google.com/store/apps/details?id=com.nofoodmedwaste.app" rel="noopener" target="_blank">Get it on Google Play</a>
+<figure class="platform-qr"><a href="https://play.google.com/store/apps/details?id=com.nofoodmedwaste.app" target="_blank" rel="noopener" aria-label="NoFoodMedWaste on Google Play"><img src="assets/google-play-qr.png" width="152" height="152" loading="lazy" alt="QR code for the NoFoodMedWaste Google Play listing"/></a><figcaption>Scan to find NoFoodMedWaste on Google Play</figcaption></figure>
 </div>
 <div class="platform-card disabled">
 <img alt="Apple logo" class="platform-logo apple-logo" src="assets/apple-logo-grey.svg"/><h3>iOS App</h3><div class="platform-status">Coming Soon</div>
@@ -343,7 +366,7 @@ html{scroll-behavior:smooth}section[id],h2[id]{scroll-margin-top:125px}@media(ma
 </div>
 <div class="android-attribution shared-platform-legal">Android is a trademark of Google LLC. The Android robot is reproduced from work created and shared by Google and used according to the Creative Commons 3.0 Attribution License.<br/>Apple, the Apple logo, iPhone, iPad, and App Store are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</div></div></section>
 </main>
-<footer><div class="wrap"><div class="footgrid"><div><img alt="NoFoodMedWaste" class="footlogo" src="assets/brand-logo-new.png"/><p>Save Resources. Reduce Waste. Make an Impact.</p></div><div><div class="footerTitle">Quick Links</div><div class="footerlinks2"><a href="https://www.nofoodmedwaste.com/" rel="noopener" target="_blank">🌐 Website<br/>www.nofoodmedwaste.com</a><a href="https://app.nofoodmedwaste.com" rel="noopener" target="_blank">🚀 Open App<br/>app.nofoodmedwaste.com</a><a href="mailto:support@nofoodmedwaste.com">📱 Android Testing<br/>Contact Us</a><a href="mailto:support@nofoodmedwaste.com">📧 Contact<br/>support@nofoodmedwaste.com</a></div></div><div><div class="footerTitle">Legal</div><div class="footerlinks"><a href="https://app.nofoodmedwaste.com/privacy" rel="noopener" target="_blank">Privacy Policy</a><a href="https://app.nofoodmedwaste.com/terms" rel="noopener" target="_blank">Terms &amp; Conditions</a><a href="https://app.nofoodmedwaste.com/accessibility" rel="noopener" target="_blank">Accessibility</a></div></div><section class="tree-nation-section" aria-labelledby="tree-nation-title">
+<footer><div class="wrap"><div class="footgrid"><div><img alt="NoFoodMedWaste" class="footlogo" src="assets/brand-logo-new.png"/><p>Save Resources. Reduce Waste. Make an Impact.</p></div><div><div class="footerTitle">Quick Links</div><div class="footerlinks2"><a href="https://www.nofoodmedwaste.com/" rel="noopener" target="_blank">🌐 Website<br/>www.nofoodmedwaste.com</a><a href="https://app.nofoodmedwaste.com" rel="noopener" target="_blank">🚀 Open App<br/>app.nofoodmedwaste.com</a><a href="https://play.google.com/store/apps/details?id=com.nofoodmedwaste.app" rel="noopener" target="_blank">📱 Android App<br/>Get it on Google Play</a><a href="mailto:support@nofoodmedwaste.com">📧 Contact<br/>support@nofoodmedwaste.com</a></div><div class="footer-social"><div class="footerTitle">Follow Us</div><div class="footer-social-links"><a href="https://www.facebook.com/profile.php?id=61596304384366" target="_blank" rel="noopener noreferrer" aria-label="NoFoodMedWaste on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.62.77-1.62 1.56V12h2.77l-.44 2.89h-2.33v6.99A10 10 0 0 0 22 12Z"/></svg><span>Facebook</span></a><a href="https://www.instagram.com/nofoodmedwaste/" target="_blank" rel="noopener noreferrer" aria-label="NoFoodMedWaste on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a></div></div></div><div><div class="footerTitle">Legal</div><div class="footerlinks"><a href="https://app.nofoodmedwaste.com/privacy" rel="noopener" target="_blank">Privacy Policy</a><a href="https://app.nofoodmedwaste.com/terms" rel="noopener" target="_blank">Terms &amp; Conditions</a><a href="https://app.nofoodmedwaste.com/accessibility" rel="noopener" target="_blank">Accessibility</a></div></div><section class="tree-nation-section" aria-labelledby="tree-nation-title">
 <h2 id="tree-nation-title">Together, we reduce food, medicine and cosmetic waste and help restore forests.</h2>
 <p>Supporting reforestation through Tree-Nation's Climate Action Website initiative.</p>
 <div class="tree-nation-widget" aria-label="Tree-Nation Climate Action Website label">
