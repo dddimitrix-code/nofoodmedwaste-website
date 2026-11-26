@@ -209,10 +209,11 @@ html{scroll-behavior:smooth}section[id],h2[id]{scroll-margin-top:125px}@media(ma
 
 
 
-<link rel="icon" href="/favicon.ico?v=31" sizes="any" type="image/x-icon"/>
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=31"/>
-<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=31"/>
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=31"/>
+<link rel="icon" href="favicon.ico?v=342" sizes="any" type="image/x-icon"/>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=342"/>
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png?v=342"/>
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=342"/>
+<link rel="stylesheet" href="assets/accessibility.css?v=343">
 </head>
 <body>
 <a class="skip-link" href="#top">Skip to main content</a>
@@ -226,7 +227,7 @@ html{scroll-behavior:smooth}section[id],h2[id]{scroll-margin-top:125px}@media(ma
 <a href="#coming-soon">Coming Soon</a>
 <a href="#download">Choose Platform</a>
 </div></div></nav>
-<main id="top">
+<main id="top" tabindex="-1">
 <section class="hero"><div class="wrap heroGrid"><div><span class="pill">🌱 Food + Medicine + Cosmetics Waste Prevention</span><div class="availability"><span>✅ Android App Available on Google Play</span><span>✅ Web App Available</span><a href="https://app.nofoodmedwaste.com" rel="noopener" target="_blank">🌐 Access anywhere at app.nofoodmedwaste.com</a></div><h1>Stop waste before it happens.</h1>
 <div class="hero-benefits">
 <div>✓ Track expiry dates</div>
@@ -372,6 +373,7 @@ html{scroll-behavior:smooth}section[id],h2[id]{scroll-margin-top:125px}@media(ma
 <div class="tree-nation-widget" aria-label="Tree-Nation Climate Action Website label">
 <div data-widget-type="offset-website" data-tree-nation-code="87efd36b0a3ae62f" data-lang="en" data-theme="dark"></div>
 </div>
+<a class="tree-nation-fallback" href="https://tree-nation.com/climate-action-website" target="_blank" rel="noopener noreferrer">Learn about Tree-Nation</a>
 </section></div><div class="copy">© 2026 NoFoodMedWaste 🌱</div></div></footer>
 <script src="https://widgets.tree-nation.com/js/widgets/v3/widgets.min.js" defer></script>
 <script>
@@ -392,4 +394,6 @@ document.addEventListener('keydown', event => {
   }
 });
 </script>
+<button id="nfa-launch" type="button" aria-label="Open accessibility menu" aria-haspopup="dialog" aria-controls="nfa-dialog" aria-expanded="false"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="5" r="3" fill="currentColor" stroke="none"/><path d="M5 11l11 3 11-3M16 14v7m0-1-7 10m7-10 7 10"/></svg></button>
+<dialog id="nfa-dialog" aria-labelledby="nfa-title"><header><h2 id="nfa-title">Accessibility Menu</h2><button id="nfa-close" type="button" aria-label="Close accessibility menu">×</button></header><div class="nfa-body"><h3>Display &amp; reading settings</h3><div class="nfa-grid" id="nfa-options"></div><h3>Accessibility profiles</h3><div class="nfa-grid" id="nfa-profiles"></div><button type="button" class="nfa-reset">Reset All Settings</button><p role="status" aria-live="polite"></p><p>Preferences are stored on this browser. These tools supplement, not replace, accessible website design.</p><p>NoFoodMedWaste · Accessibility for Everyone</p></div></dialog><div class="nfa-guide" hidden aria-hidden="true"></div><script src="assets/accessibility.js?v=342" defer></script>
 </body></html>
